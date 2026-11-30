@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.ino": "cpp"
+  },
+  "files.trimTrailingWhitespace": true,
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  },
+  "C_Cpp.errorSquiggles": "disabled"
+}
