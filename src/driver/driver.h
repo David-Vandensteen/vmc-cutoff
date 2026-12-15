@@ -7,9 +7,6 @@ class Driver {
 public:
   static void init(Setting *setting);
   static void update();
-
-private:
-  static Setting *_setting;
 };
 
 #endif
