@@ -29,6 +29,14 @@ typedef struct SettingBoard {
   SettingBoardPin pin;
 } SettingBoard;
 
+typedef struct SettingProgramTemperatureSampling {
+  unsigned long time;
+} SettingProgramTemperatureSampling;
+
+typedef struct SettingProgramTemperature {
+  SettingProgramTemperatureSampling sampling;
+} SettingProgramTemperature;
+
 typedef struct SettingProgramProfileConditionTemperature {
   int16_t min;
   int16_t max;
@@ -52,6 +60,7 @@ typedef struct SettingProgramProfile {
 
 typedef struct SettingProgram {
   char *version;
+  SettingProgramTemperature temperature;
   SettingProgramProfile profiles[SETTING_PROGRAM_PROFILE_COUNT];
 } SettingProgram;
 
