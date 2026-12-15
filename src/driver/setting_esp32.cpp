@@ -9,5 +9,10 @@ Setting* settingInit() {
   setting->board.adc.resolution = SETTING_BOARD_ADC_RESOLUTION;
   setting->board.serial.baudRate = SETTING_BOARD_SERIAL_BAUD_RATE;
   setting->program.version = VERSION;
+
+  setting->program.profiles[0].condition.temperature.min = 20;
+  setting->program.profiles[0].condition.temperature.max = 30;
+  setting->program.profiles[0].action.deepSleep = 10000;
+  setting->program.profiles[0].action.run = 5000;
   return setting;
 }

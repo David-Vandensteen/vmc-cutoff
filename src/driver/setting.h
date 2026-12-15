@@ -20,8 +20,30 @@ typedef struct SettingBoard {
   SettingBoardSerial serial;
 } SettingBoard;
 
+typedef struct SettingProgramProfileConditionTemperature {
+  int16_t min;
+  int16_t max;
+} SettingProgramProfileConditionTemperature;
+
+typedef struct SettingProgramProfileCondition {
+  SettingProgramProfileConditionTemperature temperature;
+} SettingProgramProfileCondition;
+
+typedef struct SettingProgramProfileAction {
+  unsigned long deepSleep;
+  unsigned long run;
+} SettingProgramProfileAction;
+
+typedef struct SettingProgramProfile {
+  SettingProgramProfileCondition condition;
+  SettingProgramProfileAction action;
+} SettingProgramProfile;
+
+#define SETTING_PROGRAM_PROFILE_COUNT 2
+
 typedef struct SettingProgram {
   char *version;
+  SettingProgramProfile profiles[SETTING_PROGRAM_PROFILE_COUNT];
 } SettingProgram;
 
 typedef struct Setting {
