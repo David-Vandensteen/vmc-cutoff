@@ -15,9 +15,18 @@ typedef struct SettingBoardSerial {
   unsigned long baudRate;
 } SettingBoardSerial;
 
+typedef struct SettingBoardPinTemperature {
+  uint8_t sensor;
+} SettingBoardPinTemperature;
+
+typedef struct SettingBoardPin {
+  SettingBoardPinTemperature temperature;
+} SettingBoardPin;
+
 typedef struct SettingBoard {
   SettingBoardADC adc;
   SettingBoardSerial serial;
+  SettingBoardPin pin;
 } SettingBoard;
 
 typedef struct SettingProgramProfileConditionTemperature {

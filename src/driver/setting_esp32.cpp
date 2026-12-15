@@ -3,11 +3,13 @@
 
 #define SETTING_BOARD_ADC_RESOLUTION 4095
 #define SETTING_BOARD_SERIAL_BAUD_RATE 115200
+#define SETTING_BOARD_PIN_TEMPERATURE_SENSOR 34
 
 Setting* settingInit() {
   Setting *setting = getSetting();
   setting->board.adc.resolution = SETTING_BOARD_ADC_RESOLUTION;
   setting->board.serial.baudRate = SETTING_BOARD_SERIAL_BAUD_RATE;
+  setting->board.pin.temperature.sensor = SETTING_BOARD_PIN_TEMPERATURE_SENSOR;
   setting->program.version = VERSION;
 
   setting->program.profiles[0].condition.temperature.min = 20;
